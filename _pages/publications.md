@@ -5,7 +5,7 @@ author_profile: true
 ---
 You can also find my articles on [my Google Scholar](https://scholar.google.com/citations?user=ylbrk-oAAAAJ).
 
-**Good Papers: Telling Which Research Papers Are Worth Reading.** [pdf](https://www.goodpapers.org/)<br>
+**Good Papers: Telling Which Research Papers Are Worth Reading.** [pdf](https://arxiv.org/abs/2612.04552)[pdf](https://www.goodpapers.org/)<br>
 Zhenyu Lei, Shangbin Feng, Zhaoxuan Tan, Binchi Zhang, **Zihan Chen**, Ruocheng Guo, Heng Wang, Chenyang Qiu, Song Wang, Yushun Dong, Yue Zhao, Jundong Li<br>
 The 20th ACM International Conference on Web Search and Data Mining (WSDM Demo Track), 2027 
 
