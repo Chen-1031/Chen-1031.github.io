@@ -5,6 +5,10 @@ author_profile: true
 ---
 You can also find my articles on [my Google Scholar](https://scholar.google.com/citations?user=ylbrk-oAAAAJ).
 
+**Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation.** [pdf](https://openreview.net/pdf?id=wlf1aaFD6i)<br>
+Songwei Dong, **Zihan Chen**, Peng Wang, Cong Shen<br>
+Transactions on Machine Learning Research (TMLR), 2026 
+
 **Good Papers: Telling Which Research Papers Are Worth Reading.** [pdf](https://arxiv.org/abs/2612.04552) [website](https://www.goodpapers.org/)<br>
 Zhenyu Lei, Shangbin Feng, Zhaoxuan Tan, Binchi Zhang, **Zihan Chen**, Ruocheng Guo, Heng Wang, Chenyang Qiu, Song Wang, Yushun Dong, Yue Zhao, Jundong Li<br>
 The 20th ACM International Conference on Web Search and Data Mining (WSDM Demo Track), 2027 
